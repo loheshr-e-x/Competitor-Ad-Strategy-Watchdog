@@ -5,6 +5,7 @@
   "main": "Main.xaml",
   "dependencies": {
     "UiPath.Excel.Activities": "[2.22.3]",
+    "UiPath.IntegrationService.Activities": "[1.25.0]",
     "UiPath.Mail.Activities": "[1.21.1]",
     "UiPath.OCR.Activities": "[3.24.2]",
     "UiPath.System.Activities": "[23.10.5]",

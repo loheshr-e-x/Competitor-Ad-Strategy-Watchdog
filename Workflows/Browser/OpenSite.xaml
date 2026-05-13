@@ -1,4 +1,4 @@
-<Activity mc:Ignorable="sap sap2010" x:Class="OpenSite" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="850.4,608" sap2010:WorkflowViewState.IdRef="OpenSite_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap sap2010" x:Class="OpenSite" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="850.4,1548.8" sap2010:WorkflowViewState.IdRef="OpenSite_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
       <x:String>System.Activities</x:String>
@@ -38,6 +38,9 @@
       <x:String>UiPath.Platform.SyncObjects</x:String>
       <x:String>UiPath.OCR.Activities</x:String>
       <x:String>UiPath.OCR.Contracts.Activities</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -84,27 +87,107 @@
       <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
       <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
       <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>C54267FB992_v2_sub_g.ApZEX2PHdYK1rVXrQioc51</AssemblyReference>
+      <AssemblyReference>C54267FB992_v2_sub_g.ApZEX2PHdYK1rVXrQioc51</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="OpenSite" sap:VirtualizedContainerService.HintSize="473.6,543.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="OpenSite" sap:VirtualizedContainerService.HintSize="622.4,1484" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: Example Domain" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="411.2,431.2" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" ScopeGuid="a11574c4-b60b-40ac-aa21-c925f878c1a3" Timeout="3" Version="V2">
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Use Browser Chrome: Example Domain" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="560,1372" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Always]" ScopeGuid="a11574c4-b60b-40ac-aa21-c925f878c1a3" Timeout="3" Version="V2" WebDriverMode="[UiPath.UIAutomationNext.Enums.NWebDriverMode.Disabled]">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="377.6,226.4" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="526.4,1167.2" sap2010:WorkflowViewState.IdRef="Sequence_2">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <uix:NClosePopup PopupException="{x:Null}" PopupHandled="{x:Null}" DisplayName="Close Popup" EnableAI="True" sap:VirtualizedContainerService.HintSize="334.4,136.8" sap2010:WorkflowViewState.IdRef="NClosePopup_1" PreferredButtons="[New String(){&quot;Close&quot;, &quot;Cancel&quot;}]" Version="V5" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Set your location and c…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="483.2,157.6" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a11574c4-b60b-40ac-aa21-c925f878c1a3" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="facebook.com/ads/library" CVScreenId="473f7a13-80a0-46ad-b676-98b0353f6510" CvElementArea="504, 826, 157, 49" CvType="InputBox" DesignTimeRectangle="507, 828, 153, 45" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='js_r' tag='DIV' /&gt;" Guid="67be55c9-c49a-4ad2-aa29-7c3cdb8ba872" InformativeScreenshot="018511af251122e292f89ad5ae70e334.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ad Library' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                      <uix:Target CVScreenId="473f7a13-80a0-46ad-b676-98b0353f6510" CvTextArea="397, 786, 645, 22" CvTextArgument="Set your location and choose an ad category to start your search. View search tips." CvType="Text" DesignTimeRectangle="399, 783, 644, 25" FuzzySelectorArgument="&lt;webctrl type='' class='x8t9es0 x1fvot60 xo1l8bm xxio538 x108nfp6 xq9mrsl x1h4wwuj xeuugli' tag='SPAN' aaname='Set your location and choose an ad category to start your search. ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Set your location and choose an ad category to start your search. View search tips.' /&gt;" Guid="94a29c0f-0c0b-4bec-83e8-c0e349fe68b3" SearchSteps="FuzzySelector, CV" />
+                      <uix:Target CVScreenId="473f7a13-80a0-46ad-b676-98b0353f6510" CvElementArea="397, 826, 102, 50" CvType="InputBox" DesignTimeRectangle="397, 825, 102, 49" ElementType="InputBox" Guid="1debddf3-1cdf-4676-bbe6-ca8035d51f2a" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'All ads'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="483.2,157.6" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a11574c4-b60b-40ac-aa21-c925f878c1a3" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="facebook.com/ads/library" CVScreenId="d6c7f684-2ea0-4d1a-a99d-268b9e11abbb" CvElementArea="524, 950, 34, 35" CvType="RadioButton" DesignTimeRectangle="527, 953, 30, 30" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='js_zi' tag='INPUT' type='radio' class='xjyslct x1ypdohk x5yr21d x1o0tod xdj266r x14z9mp xat24cr x1lziwak x1w3u9th x1t137rt x10l6tqk x13vifvy xh8yej3 x1vjfegm' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="5051be4e-07cb-4d99-bbf0-d16cc0366311" InformativeScreenshot="cb5bd530c3215542957ec63fb29e8f6b.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ad Library' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="d6c7f684-2ea0-4d1a-a99d-268b9e11abbb" CvTextArea="594, 959, 57, 18" CvTextArgument="All ads" CvType="Text" DesignTimeRectangle="597, 956, 53, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='js_zi' tag='SPAN' type='' class='x8t9es0 x1fvot60 xo1l8bm xxio538 x108nfp6 xq9mrsl x1yc453h x1h4wwuj xeuugli' aaname='All ads' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='All ads' /&gt;" Guid="c79348f4-5e24-4fff-9fa4-11609d2a7557" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'View search tips.'" EmptyFieldMode="[UiPath.UIAutomationNext.Enums.NEmptyFieldMode.MultiLine]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="483.2,209.6" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="a11574c4-b60b-40ac-aa21-c925f878c1a3" Text="[&quot;Nike&quot; + &quot;[k(enter)]&quot;]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="facebook.com/ads/library" CVScreenId="168e7645-cf29-4421-87ed-6d4c71a403ef" CvElementArea="663, 827, 858, 47" CvType="InputBox" DesignTimeRectangle="706, 838, 799, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='js_zq' tag='INPUT' type='search' class='xjbqb8w x972fbf x10w94by x1qhh985 x14e42zd xdj266r x14z9mp xat24cr x1lziwak x1t137rt xexx8yu xyri2b x18d9i69 x1c1uobl xwd1esu x1gnnqk1 x6lvj10 x1urst0s x1glnyev x1ad04t7 x1ix68h3 x19gujb8 xni1clt x1tutvks xfrpkgu x8t9es0 x1fvot60 xo1l8bm xxio538 x1rffpxw xh8yej3 x10emqs4' placeholder='Search by keyword or advertiser' aaname='Search by keyword or advertiser' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="bf6ef2ba-c775-49c9-a25f-2a585ede044d" InformativeScreenshot="48e6fa9f6e347b9de52256bc11dae283.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ad Library' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="168e7645-cf29-4421-87ed-6d4c71a403ef" CvTextArea="905, 786, 137, 22" CvTextArgument="View search tips." CvType="Text" DesignTimeRectangle="908, 785, 135, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='View search tips.' tag='SPAN' type='' class='x8t9es0 x1fvot60 xxio538 x108nfp6 xq9mrsl x1h4wwuj x117nqv4 xeuugli' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='View search tips.' /&gt;" Guid="6b53cfb2-1e79-4086-b2eb-d6320a126291" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <ui:RepeatNumberOfTimesX DisplayName="Repeat Number of Times" sap:VirtualizedContainerService.HintSize="483.2,432.8" sap2010:WorkflowViewState.IdRef="RepeatNumberOfTimesX_1" NumberOfTimes="3" StartAt="1">
+              <ui:RepeatNumberOfTimesX.Body>
+                <ActivityAction x:TypeArguments="x:Int32">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentItem" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,266.4" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DelayMS="1000" DisplayName="Send Hotkey 'CENTER'" sap:VirtualizedContainerService.HintSize="387.2,154.4" sap2010:WorkflowViewState.IdRef="SendHotkey_1" Key="pgdn" KeyModifiers="None" SpecialKey="True">
+                      <ui:SendHotkey.Target>
+                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="f0b99bb5-08cb-4539-a4a1-3366615d9688" InformativeScreenshot="08e604f4beaf65b0756edc7a105effa4" Selector="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='9' tag='DIV' /&gt;">
+                          <ui:Target.TimeoutMS>
+                            <InArgument x:TypeArguments="x:Int32" />
+                          </ui:Target.TimeoutMS>
+                          <ui:Target.WaitForReady>
+                            <InArgument x:TypeArguments="ui:WaitForReady" />
+                          </ui:Target.WaitForReady>
+                        </ui:Target>
+                      </ui:SendHotkey.Target>
+                    </ui:SendHotkey>
+                  </Sequence>
+                </ActivityAction>
+              </ui:RepeatNumberOfTimesX.Body>
+            </ui:RepeatNumberOfTimesX>
           </Sequence>
         </ActivityAction>
       </uix:NApplicationCard.Body>
@@ -116,7 +199,7 @@
         </ActivityFunc>
       </uix:NApplicationCard.OCREngine>
       <uix:NApplicationCard.TargetApp>
-        <uix:TargetApp Area="-9, -9, 1938, 1158" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="5f1e8144a04c7ab461abe1b8e234ee76.jpg" Selector="&lt;html app='chrome.exe' htmlwindowname='_new' title='Example Domain' /&gt;" Url="https://example.com/">
+        <uix:TargetApp Area="-9, -9, 1938, 1158" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="80887c69c1fdc44c182a771c95b0b657.jpg" Selector="&lt;html app='chrome.exe' title='Ad Library' /&gt;" Url="https://www.facebook.com/ads/library/" Version="V2">
           <uix:TargetApp.Arguments>
             <InArgument x:TypeArguments="x:String" />
           </uix:TargetApp.Arguments>
